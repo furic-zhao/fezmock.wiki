@@ -1,10 +1,3 @@
-# FEZMOCK
-FEZMOCK是一套前端数据模拟开发框架，让前端工程师独立于后端进行开发。增加单元测试的真实性，通过随机数据，模拟各种数据场景。
-
-## FEZMOCK使用背景
-
-在一个Web项目开发过程中，需要前后端定义数据接口、参数等工作，同时产生了一个巨大的耦合问题--前端工程师完全需要依赖后端工程师的数据接口以及后端联调环境。当一个FE快速完成了页面的搭建，需要后端数据来完成页面交互等工作时，他唯一能做的就是等待RD完成他的工作，有时甚至还需要RD来搭建一个联调环境。FEZMOCK就是为解决前后端并行开发、提高团队研发效率。
-
 ## FEZMOCK安装
 
 - NPM安装
@@ -66,3 +59,16 @@ import fezmock from 'fezmock';
   }]
 }
 ````
+## 使用文档
+
+* **[语法规范](/furic-zhao/fezmock/wiki/语法规范)**
+* **[随机数据](/furic-zhao/fezmock/wiki/随机数据)**
+    * [基本数据](/furic-zhao/fezmock/wiki/基本数据)
+    * [日期数据](/furic-zhao/fezmock/wiki/日期数据)
+    * [图像数据](/furic-zhao/fezmock/wiki/图像数据)
+    * [颜色数据](/furic-zhao/fezmock/wiki/颜色数据)
+    * [文本数据](/furic-zhao/fezmock/wiki/文本数据)
+    * [姓名数据](/furic-zhao/fezmock/wiki/姓名数据)
+    * [网站数据](/furic-zhao/fezmock/wiki/网站数据)
+    * [城市数据](/furic-zhao/fezmock/wiki/城市数据)
+    * [其它数据](/furic-zhao/fezmock/wiki/其它数据)
