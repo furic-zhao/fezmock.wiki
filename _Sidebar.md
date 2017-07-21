@@ -1,4 +1,4 @@
-* **[首页](/furic-zhao/fezmock/wiki)**
+* **[开始使用](/furic-zhao/fezmock/wiki)**
 * **[语法规范](/furic-zhao/fezmock/wiki/语法规范)**
 * **[随机数据](/furic-zhao/fezmock/wiki/随机数据)**
     * [基本数据](/furic-zhao/fezmock/wiki/基本数据)
