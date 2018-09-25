@@ -8,37 +8,19 @@ npm install fezmock --save
 
 ## FEZMOK使用方法
 
-FEZMOCK需要与 【[FEZ前端模块化工程开发框架](https://github.com/furic-zhao/fez)】配合使用，通过FEZ的配置开启及模块化注入机制，可以模拟研发、上线后的数据环境，让前端独立于后端开发，也方便给业务方、或领导演示使用。
-
-- 首先需要在`fez.config.js`文件中开启 `useMock`配置项。
 
 ````bash
-useMock: {
-    dev: true, //dev打包使用Mock数据
-    dist: true //dist打包使用Mock数据
-}
-````
-- 在需要模拟数据的模块文件中引入`fezmock`，多数情况是在`service.js`文件中。并将有关MOCK逻辑的代码块放在`/* @if MOCK */`与`/* @endif */`之间区域。
-
-
-````bash
-/* @if MOCK */
 import fezmock from 'fezmock';
-/* @endif */
-````
 
-````bash
-/* @if MOCK */
-  let rtnData = fezmock.mock({
-    "data|2": [{
-      "name": '@cword(80)',
-      "price": "@natural(3000, 8000).00",
-      "commentNum": '@integer(6000, 60000)',
-      "hot": '@boolean',
-      "img": "@dataImage('100x100','我是产品图片')"
-    }]
-  });
-/* @endif */
+let rtnData = fezmock.mock({
+  "data|2": [{
+    "name": '@cword(80)',
+    "price": "@natural(3000, 8000).00",
+    "commentNum": '@integer(6000, 60000)',
+    "hot": '@boolean',
+    "img": "@dataImage('100x100','我是产品图片')"
+  }]
+});
 ````
 `rtnData` 的返回值为：
 
